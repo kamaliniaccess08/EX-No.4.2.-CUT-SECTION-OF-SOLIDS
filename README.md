@@ -11,38 +11,72 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open a New Sketch to begin creating the given model. 
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+![image](
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+2. In the Document Settings panel on the left side, locate the Units option. Change the units from mm, g to m, kg and set them as the default units. 
+3. Select the Front View plane and draw a vertical line of length 0.721 m starting from the origin.
 
-5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+![image](
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+4. From the endpoint of the first line, create another line with a length of 1.986 m. 
+5. At the point where the two lines meet, create a circle with a radius of 2.113 m, positioned parallel to the Y axis. 
 
-7.Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+![image](
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
 
-## INPUT:
+6. Draw another circle at the same centre with a radius of 2.261 m. 
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+
+![image](
+
+
+7. Draw a vertical line along the Y-axis with a length of 1.501 m. From its endpoint, create a horizontal line measuring 1.366 m. 
+8. At the endpoint of the horizontal line, draw a vertical line of 0.148 m. Then, create a horizontal line of 0.123 m along the line measuring 1.501 m. Draw another straight line connecting it to the 0.123 m line.
+
+
+![image](
+
+
+9. Create the additional line at the endpoint of the 0.148 m line. Use the Trim command in the Modify panel to remove the unwanted sketch portions. 
+
+
+![image](
+
+
+10. Draw a line of length 0.148 m between the two circles. 
+
+
+![image](
+
+
+11. Click Finish Sketch to complete the 
+profile.
+
+![image](
+
+
+13. From the Create panel, select Revolve. Choose the required body and specify the plane or axis about which the profile must be revolved.
+14. Select the Fillet command from the Modify panel and apply a fillet of 0.10 m to both bottom lines.
+
+![image](
+
+
+16. Switch to the Drawing workspace and prepare the model drawing using the ISO Standard. 
+
 
 ## OUTPUT:
 
+
+![image](
+
+
+![image](
 
 ## RESULT:
 Thus, the cut section for solid model is created.
